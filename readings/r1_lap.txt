@@ -1,6 +1,0 @@
-one lap  = e^(3 i pi) = -1: the reading is reversed
-two laps = e^(6 i pi) = +1: the reading returns
-H(H(M)) = M^T:        max error 0.0e+00
-H^4(M) = M:           max error 0.0e+00
-H fixes the shared part (M+M^T)/2:          max error 0.0e+00
-H turns the opposed part (M-M^T)/2 by i:    max error 0.0e+00

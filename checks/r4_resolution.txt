@@ -1,0 +1,11 @@
+8 variables, 300 satisfiable and 300 unsatisfiable formulas
+   width unbounded: satisfiable never refuted 300/300, unsatisfiable refuted 300/300
+   width at most 3: satisfiable never refuted 300/300, unsatisfiable refuted 300/300
+
+unsatisfiable random 3-CNF, 4.5n clauses, width of derived clauses at most 3 (10 formulas per row)
+   n  refuted  clauses held (median)      n^3  seconds
+  10    10/10                   1153     1000      0.3
+  15    10/10                   4078     3375      1.7
+  20    10/10                   9913     8000      7.0
+  25    10/10                  19609    15625     16.2
+  30    10/10                  34193    27000     40.9

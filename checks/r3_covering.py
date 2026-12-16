@@ -1,5 +1,5 @@
-"""Readings for Proposition 5: the falsifying subcubes, written by F's own symbols, cover the cube exactly when
-F is unsatisfiable.  Run: python3 readings/r3_covering.py"""
+"""Checks for Theorem 3: the falsifying subcubes, written by F's own symbols, cover the cube exactly when
+F is unsatisfiable.  Run: python3 checks/r3_covering.py"""
 from common import balanced_sample, subcube
 
 n = 8

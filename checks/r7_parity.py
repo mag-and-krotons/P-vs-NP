@@ -1,6 +1,6 @@
-"""Readings for Propositions 9 and 10: parity formulas T(G, c) on simple 3-regular graphs with odd total charge.
-The sum of all constraints over GF(2) reads each edge twice; the formula is closed under width-3 resolution.
-Run: python3 readings/r7_parity.py"""
+"""Checks for Propositions 8 and 9: parity formulas T(G, c) on simple 3-regular graphs with odd total charge.
+The sum of all constraints over GF(2) contains each edge twice; the formula is closed under width-3 resolution.
+Run: python3 checks/r7_parity.py"""
 import itertools
 import random
 from common import resolve_closure
@@ -44,7 +44,7 @@ for V in (6, 100, 10000):
             if v in e:
                 times[i] += 1
     left = sum(t % 2 for t in times)
-    print(f"   V = {V:>5}: every edge read {set(times)} times, left over {left}; charges sum to 1: 0 = 1; "
+    print(f"   V = {V:>5}: every edge in {set(times)} constraints, left over {left}; charges sum to 1: 0 = 1; "
           f"steps {sum(times)}")
 
 print("\nclosed under width-3 resolution:")

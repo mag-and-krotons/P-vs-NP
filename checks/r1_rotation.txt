@@ -1,0 +1,7 @@
+e^(i pi) = -1; e^(3 i pi) = -1; e^(6 i pi) = +1
+V^2 = X (NOT):              max error 0.0e+00
+V^4 = I:                    max error 0.0e+00
+V|0> = (0.50+0.50j) |0> + (0.50-0.50j) |1>, weights 0.50 and 0.50
+n = 1: V applied to each of n bits from 0 gives weight 2^-n to every assignment: True
+n = 3: V applied to each of n bits from 0 gives weight 2^-n to every assignment: True
+n = 8: V applied to each of n bits from 0 gives weight 2^-n to every assignment: True

@@ -1,4 +1,4 @@
 d(F) + d(not F) = 1:                         600/600
-f + (half-turned f) = 0 at every assignment: 600/600
-mean of f at the midpoint = 1 - 2 d(F):      600/600
+f + (f rotated by pi) = 0 at every point:   600/600
+mean of f under uniform weights = 1 - 2 d(F): 600/600
 F satisfiable exactly when d(F) > 0:         600/600

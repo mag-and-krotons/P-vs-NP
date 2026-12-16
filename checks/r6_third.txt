@@ -1,0 +1,3 @@
+m = 1: order  4, visits  4 of  4 elements, first coordinate nonzero while second is zero at k = none, elements of order 3 at k = none
+m = 2: order  4, visits  4 of  8 elements, first coordinate nonzero while second is zero at k = none, elements of order 3 at k = none
+m = 3: order 12, visits 12 of 12 elements, first coordinate nonzero while second is zero at k = [4, 8], elements of order 3 at k = [4, 8]

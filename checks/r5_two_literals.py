@@ -1,16 +1,16 @@
-"""Readings for Proposition 7: with two literals per clause, F is unsatisfiable exactly when some literal reaches its
-negation and the negation reaches it back: a closed lap. Steps grow linearly.
-Run: python3 readings/r5_two_literals.py"""
+"""Checks for Proposition 6: with two literals per clause, F is unsatisfiable exactly when some literal reaches its
+negation and back: an implication cycle through both. Steps grow linearly.
+Run: python3 checks/r5_two_literals.py"""
 import random
 from common import balanced_sample
 
 
-def closed_lap(F, n):
+def implication_cycle(F, n):
     nxt = [[] for _ in range(2 * n)]                    # literal (v, s) is node 2v + s
     for (a, sa), (b, sb) in F:
         nxt[2 * a + (1 - sa)].append(2 * b + sb)        # not-first implies second
         nxt[2 * b + (1 - sb)].append(2 * a + sa)        # not-second implies first
-    # strongly connected components (Tarjan, iterative): x and not-x in one component = a closed lap
+    # strongly connected components (Tarjan, iterative): x and not-x in one component
     index, low, comp, on, stack, steps = {}, {}, {}, set(), [], 0
     c = 0
     for root in range(2 * n):
@@ -48,11 +48,11 @@ def closed_lap(F, n):
 
 
 pool = balanced_sample(10, 2, (10, 60), 300, seed=12)
-ok = sum(closed_lap(F, 10)[0] == sat for sat, g in pool.items() for F in g)
-print(f"10 variables, two literals per clause: closed lap decides {ok}/600")
+ok = sum(implication_cycle(F, 10)[0] == sat for sat, g in pool.items() for F in g)
+print(f"10 variables, two literals per clause: implication cycles decide {ok}/600")
 rng = random.Random(5)
 print(f"{'n':>7} {'clauses':>8} {'steps':>9} {'steps / (n + clauses)':>22}")
 for n in (1000, 10000, 100000):
     F = [tuple((v, rng.randint(0, 1)) for v in rng.sample(range(n), 2)) for _ in range(n)]
-    _, st = closed_lap(F, n)
+    _, st = implication_cycle(F, n)
     print(f"{n:>7} {n:>8} {st:>9} {st / (2 * n):>22.2f}")

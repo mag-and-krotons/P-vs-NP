@@ -59,8 +59,8 @@ def dpll(F, a=None):
     return dpll(F, {**a, v: 0}) or dpll(F, {**a, v: 1})
 
 
-def resolve_closure(F, bound=None):
-    """Returns (refuted, clauses held, resolvents made)."""
+def resolve_closure(F, bound=None, subsume=False):
+    """Returns (refuted, clauses held, resolvents made). With subsume, a resolvent containing a held clause is not kept."""
     W = set(frozenset(C) for C in F)
     by = {}
     for w in W:
@@ -75,6 +75,8 @@ def resolve_closure(F, bound=None):
                     continue
                 r = frozenset(l for l in a | b if l[0] != v)
                 if (bound is not None and len(r) > bound) or r in W:
+                    continue
+                if subsume and any(w <= r for w in W):
                     continue
                 made += 1
                 if not r:

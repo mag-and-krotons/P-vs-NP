@@ -1,7 +1,7 @@
-"""Readings for Proposition 6: combining two clauses that clash at exactly one variable (resolution) never
+"""Checks for Proposition 5: combining two clauses that clash at exactly one variable (resolution) never
 refutes a satisfiable formula, and run to closure it refutes every unsatisfiable one.
-Also: with every derived clause kept at width at most 3, the readings on random 3-CNF near the threshold.
-Run: python3 readings/r4_resolution.py [largest n, default 30]"""
+Also: with every derived clause kept at width at most 3, the results on random 3-CNF near the threshold.
+Run: python3 checks/r4_resolution.py [largest n, default 30]"""
 import random
 import sys
 import time
@@ -11,8 +11,8 @@ from common import balanced_sample, dpll, random_cnf, resolve_closure
 pool = balanced_sample(8, 3, (8, 40), 300, seed=3)
 print("8 variables, 300 satisfiable and 300 unsatisfiable formulas")
 for bound in (None, 3):
-    sat_ok = sum(not resolve_closure(F, bound)[0] for F in pool[True])
-    uns_ok = sum(resolve_closure(F, bound)[0] for F in pool[False])
+    sat_ok = sum(not resolve_closure(F, bound, subsume=bound is None)[0] for F in pool[True])
+    uns_ok = sum(resolve_closure(F, bound, subsume=bound is None)[0] for F in pool[False])
     print(f"   width {'unbounded' if bound is None else 'at most 3'}: satisfiable never refuted {sat_ok}/300, "
           f"unsatisfiable refuted {uns_ok}/300")
 
