@@ -2,8 +2,6 @@
 
 **Abhijit Singh** · Independent Researcher · ORCID [0009-0002-7161-1805](https://orcid.org/0009-0002-7161-1805)
 
-Paper: [`paper/p-vs-np.pdf`](paper/p-vs-np.pdf) · source [`paper/p-vs-np.tex`](paper/p-vs-np.tex)
-
 ## The question
 
 Cook (1971) asked whether every problem whose solutions can be verified in polynomial time can also be
@@ -55,10 +53,4 @@ Each program's output is saved beside it as a `.txt` file.
 
 ```bash
 python3 checks/r3_covering.py
-```
-
-## Building the paper
-
-```bash
-cd paper && pdflatex p-vs-np.tex && pdflatex p-vs-np.tex
 ```
