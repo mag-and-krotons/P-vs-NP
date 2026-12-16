@@ -20,7 +20,7 @@ symbol by symbol, the subcube Q(C) of the assignments that falsify it, and
 A certificate is a point this family leaves uncovered. The absence of a certificate is the covering. Each
 statement is the negation of the other, and the family is written in one pass over F.
 
-The paper concludes: **P is the inverse of NP, and NP is the inverse of P.**
+The paper concludes: **P and NP are the two sides of one covering, each the negation of the other.**
 
 ## The statements
 
