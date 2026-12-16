@@ -1,0 +1,3 @@
+place 1: first return at  4, visits  4 of  4 pairs, moves while the quarter is at rest at steps none, order-3 steps none
+place 2: first return at  4, visits  4 of  8 pairs, moves while the quarter is at rest at steps none, order-3 steps none
+place 3: first return at 12, visits 12 of 12 pairs, moves while the quarter is at rest at steps [4, 8], order-3 steps [4, 8]

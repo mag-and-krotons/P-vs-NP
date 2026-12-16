@@ -1,0 +1,5 @@
+10 variables, two literals per clause: closed lap decides 600/600
+      n  clauses     steps  steps / (n + clauses)
+   1000     1000      2000                   1.00
+  10000    10000     20000                   1.00
+ 100000   100000    200000                   1.00

@@ -1,0 +1,1 @@
+the subcubes Q(C) cover all 256 assignments exactly when F is unsatisfiable: 600/600

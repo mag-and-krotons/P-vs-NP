@@ -1,0 +1,13 @@
+G = K4 (6 variables, 16 clauses):
+   satisfiable: False; width-3 resolvents not already in F: 0; clauses held: 16 = 16
+
+sum of all constraints over GF(2):
+   V =     6: every edge read {2} times, left over 0; charges sum to 1: 0 = 1; steps 18
+   V =   100: every edge read {2} times, left over 0; charges sum to 1: 0 = 1; steps 300
+   V = 10000: every edge read {2} times, left over 0; charges sum to 1: 0 = 1; steps 30000
+
+closed under width-3 resolution:
+   V =   6: 24 clauses, new width-3 resolvents 0
+   V =   8: 32 clauses, new width-3 resolvents 0
+   V =  12: 48 clauses, new width-3 resolvents 0
+   V =  24: 96 clauses, new width-3 resolvents 0
